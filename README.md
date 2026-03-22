@@ -2,5 +2,5 @@
 
 
 
-Alžbeta II.
+Alžbeta II. Elizabeth Bowes-Lyon
 
